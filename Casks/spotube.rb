@@ -1,20 +1,20 @@
 cask "spotube" do
-  version "6.0.0"
-  sha256 "e460de6a0a0c60afda63af1d1c022f3e39d03610852cd7e2f4dedbc612d245d3"
+  arch arm: "apple-silicon", intel: "intel"
 
-  url "https://github.com/team-spotube/spotube/releases/download/v#{version}/Spotube-macos-apple-silicon.dmg",
+  version "6.1.0"
+  sha256 arm:   "35b76ac272845cbcbbde7a5e4416b1c209d3eeed5479289d765a7a3b406ddba7",
+         intel: "da6cdb0312c7f39b9535248d8387eb7477f8c595b825f791ab8cb8c1bf84b98c"
+
+  url "https://github.com/team-spotube/spotube/releases/download/v#{version}/Spotube-macos-#{arch}.dmg",
       verified: "github.com/team-spotube/spotube/"
   name "Spotube"
   desc "Open source, plugin powered music streaming client"
-  homepage "https://spotube.cc/"
+  homepage "https://spotube.org/"
 
   livecheck do
     url :url
     strategy :github_latest
   end
-
-  # Intel macs aren't supported: GraalVM native-image can't cross-compile the DMG
-  depends_on arch: :arm64
 
   app "Spotube.app"
 
