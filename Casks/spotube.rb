@@ -1,12 +1,11 @@
 cask "spotube" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "6.1.0"
-  sha256 arm:   "35b76ac272845cbcbbde7a5e4416b1c209d3eeed5479289d765a7a3b406ddba7",
-         intel: "da6cdb0312c7f39b9535248d8387eb7477f8c595b825f791ab8cb8c1bf84b98c"
+  version "6.2.0"
+  sha256 arm:   "fa4d430bbcc32f6eadfd2f4ef265fcc6960873cd82798bf380c37206ce2b53f3",
+         intel: "c9d8ff6867ea2704a88dcbebce82ccdf3afcd174c2143740f6e0cfc2f68bb41b"
 
-  url "https://github.com/team-spotube/spotube/releases/download/v#{version}/Spotube-macos-#{arch}.dmg",
-      verified: "github.com/team-spotube/spotube/"
+  url "https://github.com/team-spotube/spotube/releases/download/v#{version}/Spotube-macos-#{arch}.dmg"
   name "Spotube"
   desc "Open source, plugin powered music streaming client"
   homepage "https://spotube.org/"
